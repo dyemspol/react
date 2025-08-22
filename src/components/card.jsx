@@ -2,17 +2,14 @@ import React from "react";
 
 const Card = (props) => {
   return (
-    <div className="border rounded-xl p-4 shadow-md w-60">
-      <img
-        src={props.src}
-        alt={props.alt}
-        className="w-full h-40 object-cover rounded-lg mb-3"
-      />
-      <div className="text-center">
-        <h1 className="font-semibold text-lg">{props.title}</h1>
-        <p className="text-blue-600 font-bold mt-2">{props.price}</p>
-      </div>
-    </div>
+    <tr className="hover:bg-gray-50">
+      <td className="px-4 border">{props.firstname}</td>
+      <td className="px-4 border">{props.lastname}</td>
+      <td className="px-4 border">{props.age}</td>
+      <td className="px-4 border">{props.email}</td>
+      <td className="px-4 border">{props.phone}</td>
+      <td className="px-4 border">{props.address}</td>
+    </tr>
   );
 };
 

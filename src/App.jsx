@@ -1,27 +1,35 @@
 import React from "react";
 import Card from "./components/card";
-import Product from "./products";
+import People from "./products";
+
 const App = () => {
-  // const ProductList = Product.map((Product) => {
-  //   return (
-  //     <Card
-  //       key={Product.id}
-  //       src={Product.image}
-  //       alt={Product.alt}
-  //       title={Product.name}
-  //       price={Product.price}
-  //     />
-  //   );
-  // });
   return (
-    <div>
-      <h1 className="text-center text-2xl pb-10">Cards</h1>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-y-10 justify-items-center">
-        {Product.map((p) => (
-          <Card key={p.id} src={p.image} title={p.name} price={p.price} />
-        ))}
-      </div>
-    </div>
+    <>
+      <table>
+        <thead className="bg-red-100 text-gray-700">
+          <tr>
+            <th className="px-4  border">Firstname</th>
+            <th className="px-4  border">Lastname</th>
+            <th className="px-4  border">Age</th>
+            <th className="px-4 border">Email</th>
+            <th className="px-4 border">Phone</th>
+            <th className="px-4  border">Address</th>
+          </tr>
+        </thead>
+        <tbody>
+          {People.map((name) => (
+            <Card
+              firstname={name.firstName}
+              lastname={name.lastName}
+              age={name.age}
+              email={name.email}
+              phone={name.phone}
+              address={name.address}
+            />
+          ))}
+        </tbody>
+      </table>
+    </>
   );
 };
 
